@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Environment and private configuration
+.env
+.env.local
+.env.*
+api/config.local.php
+
+# Build files
+dist/
+frontend/dist/
+
+# Logs
+*.log
